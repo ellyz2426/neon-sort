@@ -1,0 +1,27 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; gap: 8; padding: 16; backgroundColor: #0a0a2aee; borderRadius: 12; borderColor: #00ffff44; borderWidth: 1; }
+    .title { fontSize: 22; color: #00ffff; }
+    .text { fontSize: 11; color: #ccddee; width: 260; }
+    .heading { fontSize: 13; color: #00ffcc; }
+    .btn { fontSize: 13; color: #ffffff; backgroundColor: #1a1a3a; padding: 8; borderRadius: 6; borderColor: #00ffff44; borderWidth: 1; width: 120; textAlign: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #00aacc; }
+  </style>
+  <container class="root">
+    <text class="title">How to Play</text>
+    <text class="heading">Goal</text>
+    <text class="text">Sort the colored liquid so each tube contains only one color.</text>
+    <text class="heading">Controls</text>
+    <text class="text">Click/tap a tube to select it, then click another tube to pour. You can only pour onto matching colors or empty tubes.</text>
+    <text class="heading">Tips</text>
+    <text class="text">- Multiple same-color layers pour at once</text>
+    <text class="text">- Use Undo to take back a move</text>
+    <text class="text">- Empty tubes give you room to work</text>
+    <text class="heading">Modes</text>
+    <text class="text">Classic: Standard puzzle solving</text>
+    <text class="text">Speed: 2-minute time limit</text>
+    <text class="text">Zen: No timer, unlimited undo</text>
+    <text class="text">Challenge: Limited number of moves</text>
+    <text class="btn" name="btn-back">Got It!</text>
+  </container>
+</panel>

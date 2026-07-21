@@ -1,0 +1,35 @@
+<panel>
+  <style>
+    .root { flexDirection: column; alignItems: center; gap: 4; padding: 12; backgroundColor: #0a0a2aee; borderRadius: 12; borderColor: #00ffff44; borderWidth: 1; }
+    .title { fontSize: 20; color: #00ffff; }
+    .count { fontSize: 14; color: #ffcc00; }
+    .ach { fontSize: 9; color: #88aacc; width: 280; }
+    .btn { fontSize: 13; color: #ffffff; backgroundColor: #1a1a3a; padding: 8; borderRadius: 6; borderColor: #00ffff44; borderWidth: 1; width: 120; textAlign: center; cursor: pointer; }
+    .btn:hover { backgroundColor: #00aacc; }
+  </style>
+  <container class="root">
+    <text class="title">Trophies</text>
+    <text class="count" name="ach-count">0 / 20</text>
+    <text class="ach" name="ach-0">[ ] First Sort</text>
+    <text class="ach" name="ach-1">[ ] Easy Does It</text>
+    <text class="ach" name="ach-2">[ ] Getting Harder</text>
+    <text class="ach" name="ach-3">[ ] Sort Master</text>
+    <text class="ach" name="ach-4">[ ] Speed Sorter</text>
+    <text class="ach" name="ach-5">[ ] Zen Master</text>
+    <text class="ach" name="ach-6">[ ] Challenge Accepted</text>
+    <text class="ach" name="ach-7">[ ] No Take Backs</text>
+    <text class="ach" name="ach-8">[ ] Efficient Sorter</text>
+    <text class="ach" name="ach-9">[ ] Minimal Moves</text>
+    <text class="ach" name="ach-10">[ ] Hat Trick</text>
+    <text class="ach" name="ach-11">[ ] On Fire</text>
+    <text class="ach" name="ach-12">[ ] Unstoppable</text>
+    <text class="ach" name="ach-13">[ ] Quick Thinker</text>
+    <text class="ach" name="ach-14">[ ] Lightning Sort</text>
+    <text class="ach" name="ach-15">[ ] Easy Sweep</text>
+    <text class="ach" name="ach-16">[ ] Medium Sweep</text>
+    <text class="ach" name="ach-17">[ ] Hard Sweep</text>
+    <text class="ach" name="ach-18">[ ] Sorting Addict</text>
+    <text class="ach" name="ach-19">[ ] Well Rounded</text>
+    <text class="btn" name="btn-back">Back</text>
+  </container>
+</panel>
